@@ -49,3 +49,17 @@ flowchart TD
 ## 03. Цель репозитория
 
 Находить, исследовать, проверять и систематизировать методы улучшения человеческого и искусственного интеллекта. Не просто накапливать знания, а совершенствовать механизм их получения и применения.
+
+## Method catalog / Каталог методов
+
+- [Research-backed intellectual methods / Научно обоснованные методы](research-backed-methods.md) — 13 practical techniques, 8 research sources.
+- [passive outcome methodology](passive-outcome-methodology.md)
+- [non verbal thinking](non-verbal-thinking.md)
+- [mental laboratory](mental-laboratory.md)
+- [real world analogy method](real-world-analogy-method.md)
+- [perspective shift](perspective-shift.md)
+- [free association research](free-association-research.md)
+- [experience decoding methodology](experience-decoding-methodology.md)
+- [path reconstruction learning](path-reconstruction-learning.md)
+- [incubation driven research](incubation-driven-research.md)
+- [methodology discovery methodology](methodology-discovery-methodology.md)
