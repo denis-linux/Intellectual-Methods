@@ -4,6 +4,12 @@
 
 A collection of intellectual life hacks and practical methods discovered through research, applicable to human and artificial intelligence.
 
+## Three foundational principles
+
+1. **Evolve intellectually.** Our philosophical premise is that humanity should prioritize intellectual development. Do not merely perform repetitive manual work: invent ways to eliminate it. Laziness, understood as a desire to avoid unnecessary effort, can motivate invention and automation.
+2. **Simplify and improve.** Start with a working version and repeatedly simplify, test and improve it. Marginal gains may diminish as the system matures; measure each iteration, retain genuine gains and change strategy when progress stalls.
+3. **Think about how to improve.** Instead of repeating the same task mechanically, question the approach, examine alternatives, change perspective and discover better mechanisms.
+
 ## 01. Reciprocal Development
 
 When people create or improve something, the process can also change their own thinking. By improving AI, we can discover methods for improving our own intelligence. Conversely, technologies designed to suppress or destroy can create conditions that negatively affect their creators and society.
@@ -30,6 +36,12 @@ Discover, investigate, test and systematize practical methods for improving huma
 > Улучшая интеллект, ты улучшаешь самого себя.
 
 Коллекция интеллектуальных лайфхаков и практических методов, обнаруженных в ходе исследований и применимых к человеческому и искусственному интеллекту.
+
+## Три фундаментальных принципа
+
+1. **Эволюционируй интеллектуально.** Философская позиция проекта: главное направление развития человека — интеллект. Не выполняй повторяющуюся работу руками, если можешь придумать способ её автоматизировать. Лень, понимаемая как стремление избегать лишних усилий, может стать стимулом к изобретательству.
+2. **Упрощай и улучшай.** Создай первую рабочую версию и многократно упрощай, проверяй и улучшай её. По мере совершенствования системы прирост от очередной итерации может уменьшаться. Измеряй результат, сохраняй реальные улучшения и меняй подход при достижении плато.
+3. **Думай, как улучшить.** Не повторяй одно и то же действие механически. Спрашивай себя: можно ли подойти с другой стороны, изменить способ решения, убрать лишние действия или создать новый инструмент?
 
 ## 01. Принцип взаимного развития
 
