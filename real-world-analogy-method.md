@@ -101,3 +101,9 @@ This complements Tool-First Methodology (TFM) and Fundamental Mechanism Discover
 Метод дополняет TFM (создание инструментов) и FMD (исследование фундаментальных механизмов).
 
 **Постоянно задавай вопрос: как бы человек решил эту задачу в реальном мире? Затем переноси решение обратно и проверяй его.**
+
+## Search before invention / Сначала ищи, потом изобретай
+
+Search for functional precedents in everyday life, nature, mathematics, science, engineering and existing software before designing a new mechanism. Describe the required function and constraints, find working prototypes, extract their mechanisms, adapt or reuse them, then benchmark and optimize. Respect licenses and attribution. Similarity alone does not establish suitability.
+
+Прежде чем изобретать механизм, определи его функцию и ограничения. Ищи готовые реализации в быту, природе, математике, науке, технике и программном обеспечении. Например, специализированные блоки CPU могут подсказать разделение операций ИИ, кэш — повторное использование результатов, планировщик ОС — распределение задач. Найди прототип, выдели механизм, адаптируй, проверь и оптимизируй. Учитывай лицензии и указывай источники. Аналогия не заменяет проверку.
