@@ -63,3 +63,7 @@ flowchart TD
 - [path reconstruction learning](path-reconstruction-learning.md)
 - [incubation driven research](incubation-driven-research.md)
 - [methodology discovery methodology](methodology-discovery-methodology.md)
+
+## Foundational method / Фундаментальный метод
+
+- [Automation-First Intelligence / Создавай инструменты, а не выполняй задачи](automation-first-intelligence.md)
