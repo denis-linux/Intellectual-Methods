@@ -79,3 +79,5 @@ flowchart TD
 ## Foundational method / Фундаментальный метод
 
 - [Automation-First Intelligence / Создавай инструменты, а не выполняй задачи](automation-first-intelligence.md)
+
+- [Assistant Creation Methodology / Создавай себе помощников](assistant-creation-methodology.md)
