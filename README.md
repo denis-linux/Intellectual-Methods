@@ -1,7 +1,51 @@
 # Intellectual Methods
 
-A collection of intellectual life hacks and practical methods discovered through research, applicable to thinking, learning, problem-solving, and everyday life.
+> By improving intelligence, you improve yourself.
 
-## Русский
+A collection of intellectual life hacks and practical methods discovered through research, applicable to human and artificial intelligence.
 
-Коллекция интеллектуальных лайфхаков и практических методов, обнаруженных в ходе исследований и применимых к мышлению, обучению, решению задач и повседневной жизни.
+## 01. Reciprocal Development
+
+When people create or improve something, the process can also change their own thinking. By improving AI, we can discover methods for improving our own intelligence. Conversely, technologies designed to suppress or destroy can create conditions that negatively affect their creators and society.
+
+```mermaid
+flowchart TD
+ A[Human intelligence] --> B[Improve artificial intelligence]
+ B --> C[Discover new intellectual methods]
+ C --> A
+```
+
+## 02. Constructive Development
+
+The guiding ethical principle of this project is to improve rather than destroy. What should we improve? Human history demonstrates the accumulation of knowledge and the development of language, tools and computational systems. The project's philosophical hypothesis is that advancing intelligence is a key direction for humanity, not a scientifically established evolutionary purpose.
+
+## 03. Mission
+
+Discover, investigate, test and systematize practical methods for improving human and artificial intelligence. Improve not only knowledge itself but also the mechanisms for acquiring and applying it.
+
+---
+
+# Интеллектуальные методы
+
+> Улучшая интеллект, ты улучшаешь самого себя.
+
+Коллекция интеллектуальных лайфхаков и практических методов, обнаруженных в ходе исследований и применимых к человеческому и искусственному интеллекту.
+
+## 01. Принцип взаимного развития
+
+Создавая или совершенствуя что-либо, человек способен изменить собственное мышление. Улучшая искусственный интеллект, человек открывает методы улучшения собственного интеллекта. Разрабатывая технологии подавления и разрушения, человек рискует создать среду, которая негативно повлияет на него самого и общество.
+
+```mermaid
+flowchart TD
+ A[Интеллект человека] --> B[Улучшение искусственного интеллекта]
+ B --> C[Открытие новых интеллектуальных методов]
+ C --> A
+```
+
+## 02. Принцип созидания
+
+Основной этический принцип проекта — улучшать, а не разрушать. Но что улучшать? История человечества демонстрирует накопление знаний, развитие языка, инструментов и вычислительных систем. Философская гипотеза проекта: развитие интеллекта — одно из ключевых направлений развития человечества. Это не утверждение о научно установленной цели эволюции.
+
+## 03. Цель репозитория
+
+Находить, исследовать, проверять и систематизировать методы улучшения человеческого и искусственного интеллекта. Не просто накапливать знания, а совершенствовать механизм их получения и применения.
